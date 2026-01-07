@@ -1,0 +1,7 @@
+# Configuration Netlify pour site statique
+[build]
+  # Répertoire à publier (racine du projet)
+  publish = "."
+  # Pas de commande de build nécessaire
+  command = ""
+
