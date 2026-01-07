@@ -307,18 +307,12 @@
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <!-- Configuration Supabase -->
     <script>
-        // Configuration Supabase
-        // ⚠️ IMPORTANT : Cette configuration est désactivée pour éviter que les données
-        // soient envoyées à la base de données principale.
-        // Pour activer Supabase avec une base de données séparée pour l'associé :
-        // 1. Créez un nouveau projet Supabase sur https://supabase.com
-        // 2. Créez une table "quiz_responses" avec les mêmes colonnes
-        // 3. Remplacez les valeurs ci-dessous par les nouvelles clés
+        // Configuration Supabase pour l'associé
+        // Base de données séparée de la base principale
         const SUPABASE_CONFIG = {
-            // url: 'https://VOTRE-NOUVELLE-URL.supabase.co',
-            // anonKey: 'VOTRE-NOUVELLE-CLE-ANON'
+            url: 'https://kypftdkictktvkaqoigv.supabase.co',
+            anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imt5cGZ0ZGtpY3RrdHZrYXFvaWd2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njc3ODE1NTgsImV4cCI6MjA4MzM1NzU1OH0.g1P95pxYwXAaVkCqfTxw_ONr-WuXLdSw-zlJPS260Cs'
         };
-        // Configuration désactivée - Les données ne seront pas enregistrées pour le moment
     </script>
     <script src="script.js"></script>
 </body>

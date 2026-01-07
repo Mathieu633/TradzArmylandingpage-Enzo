@@ -3,8 +3,8 @@
 // 2. Remplis les valeurs avec tes clés Supabase
 
 const SUPABASE_CONFIG = {
-  url: 'https://husvknpjlwicjoaxrudl.supabase.co' // Remplace par l'URL de ton projet Supabase
-  anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh1c3ZrbnBqbHdpY2pvYXhydWRsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njc3Mzg0NTAsImV4cCI6MjA4MzMxNDQ1MH0.9jG3M-sJ7lQV-YOUylspNmdFHLtHCzkB5dJr1P_BX4U' // Remplace par ta clé anon (publique) de Supabase
+  url: 'https://kypftdkictktvkaqoigv.supabase.co', // URL de la nouvelle base de données pour l'associé
+  anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imt5cGZ0ZGtpY3RrdHZrYXFvaWd2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njc3ODE1NTgsImV4cCI6MjA4MzM1NzU1OH0.g1P95pxYwXAaVkCqfTxw_ONr-WuXLdSw-zlJPS260Cs'
 };
 
 // Pour obtenir ces informations :
